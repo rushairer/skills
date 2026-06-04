@@ -1,0 +1,7 @@
+interface:
+  display_name: "Semantic Versioning"
+  short_description: "Manage version numbers with SemVer"
+  default_prompt: "Use $semver to determine the correct version number for a release."
+
+policy:
+  allow_implicit_invocation: true

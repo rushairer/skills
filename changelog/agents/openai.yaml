@@ -1,0 +1,7 @@
+interface:
+  display_name: "Changelog"
+  short_description: "Maintain CHANGELOG.md with Keep a Changelog"
+  default_prompt: "Use $changelog to update the CHANGELOG.md before committing."
+
+policy:
+  allow_implicit_invocation: true
