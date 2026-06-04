@@ -1,0 +1,7 @@
+interface:
+  display_name: "iOS XCUI Screenshot Tests"
+  short_description: "Write correct iOS UI screenshot tests"
+  default_prompt: "Use $ios-xcui-screenshot-tests to write XCUIAutomation screenshot capture tests."
+
+policy:
+  allow_implicit_invocation: true
